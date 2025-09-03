@@ -1,0 +1,8 @@
+{"level":"ERROR","location":"[__symbol_conversion:1352] data_ws","message":{"code":-300,"message":"Please provide a valid symbol","s":"error","type":"sub","invalid_symbols":["MCX:SILVERMIC24FEBFUT"]},"timestamp":"2025-09-01 20:59:40,489-0500","service":"FyersDataSocket"}
+{"level":"ERROR","location":"[__symbol_conversion:1352] data_ws","message":{"code":-300,"message":"Please provide a valid symbol","s":"error","type":"sub","invalid_symbols":["NIFTY50-INDEX"]},"timestamp":"2025-09-01 21:02:30,373-0500","service":"FyersDataSocket"}
+{"level":"ERROR","location":"[<lambda>:1663] data_ws","message":"Connection to remote host was lost.","timestamp":"2025-09-01 21:31:28,100-0500","service":"FyersDataSocket"}
+{"level":"DEBUG","location":"[<lambda>:1664] data_ws","message":"Response:Attempting reconnect 1 of 5...","timestamp":"2025-09-01 21:31:28,105-0500","service":"FyersDataSocket"}
+{"level":"ERROR","location":"[<lambda>:1663] data_ws","message":"Connection to remote host was lost.","timestamp":"2025-09-01 21:31:28,116-0500","service":"FyersDataSocket"}
+{"level":"DEBUG","location":"[<lambda>:1664] data_ws","message":"Response:Attempting reconnect 1 of 5...","timestamp":"2025-09-01 21:31:28,116-0500","service":"FyersDataSocket"}
+{"level":"ERROR","location":"[__symbol_conversion:1352] data_ws","message":{"code":-300,"message":"Please provide a valid symbol","s":"error","type":"sub","invalid_symbols":["MCX:SILVERMIC24FEBFUT"]},"timestamp":"2025-09-01 21:31:36,809-0500","service":"FyersDataSocket"}
+{"level":"ERROR","location":"[__symbol_conversion:1352] data_ws","message":{"code":-300,"message":"Please provide a valid symbol","s":"error","type":"sub","invalid_symbols":["NIFTY50-INDEX"]},"timestamp":"2025-09-01 21:31:36,851-0500","service":"FyersDataSocket"}
